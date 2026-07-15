@@ -112,13 +112,12 @@ Deploy as a real-time deepfake detection web application
 
 Author
 
-Mahak Taneja
+Vardhan Shandilya
 
 AI & Machine Learning Enthusiast
 
-GitHub: https://github.com/mahak9882
+GitHub: https://github.com/vardhanshandilya-alt
 
-LinkedIn: https://linkedin.com
 
 License
 
